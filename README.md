@@ -1,4 +1,3 @@
-[index.html](https://github.com/user-attachments/files/36116943/index.html)
 # rouvrir-eiffel.github.io<!DOCTYPE html>
 <html lang="fr">
 <head>
